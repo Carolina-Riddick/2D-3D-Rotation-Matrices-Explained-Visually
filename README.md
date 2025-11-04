@@ -2,6 +2,8 @@
 
 # 3D Rotation Matrices Visualisation
 
+[Kaggle Notebook](https://www.kaggle.com/code/carolinariddick/2d-3d-rotation-matrices-explained-visually/edit)
+
 This notebook provides a clear and intuitive explanation of **3D rotation matrices** — showing how rotations around the **X**, **Y**, and **Z** axes affect a coordinate system in space.
 
 The goal is to help you **visualise and understand** how rotation matrices transform the orientation of vectors for any given input angle θ.
@@ -23,27 +25,20 @@ A **rotation matrix** is an orthogonal matrix that rotates a vector in 3D space 
 
 For a rotation of an angle θ around the three principal axes:
 
-\[
-R_x(\theta) =
-\begin{bmatrix}
-1 & 0 & 0 \\
-0 & \cos\theta & -\sin\theta \\
-0 & \sin\theta & \cos\theta
-\end{bmatrix},
-\quad
-R_y(\theta) =
-\begin{bmatrix}
-\cos\theta & 0 & \sin\theta \\
-0 & 1 & 0 \\
--\sin\theta & 0 & \cos\theta
-\end{bmatrix},
-\quad
-R_z(\theta) =
-\begin{bmatrix}
-\cos\theta & -\sin\theta & 0 \\
-\sin\theta & \cos\theta & 0 \\
-0 & 0 & 1
-\end{bmatrix}
+
+Rₓ(θ) = [[1, 0, 0],
+          [0, cosθ, -sinθ],
+          [0, sinθ,  cosθ]]
+
+Rᵧ(θ) = [[ cosθ, 0, sinθ],
+          [ 0,   1, 0],
+          [-sinθ, 0, cosθ]]
+
+R_z(θ) = [[cosθ, -sinθ, 0],
+          [sinθ,  cosθ, 0],
+          [0,     0,    1]]
+
+
 
 Each matrix rotates points or axes around its corresponding axis by θ radians.
 
